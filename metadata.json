@@ -1,0 +1,6 @@
+{
+  "name": "Intra Fintech",
+  "description": "Nền tảng quản lý tài chính thông minh: tính toán vay vốn, tích lũy tiết kiệm, công cụ kế toán cá nhân và tư vấn tài chính bởi AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
